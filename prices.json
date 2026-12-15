@@ -1,0 +1,23 @@
+{
+  "verified": "2026-11-27 from `modal billing rates` on workspace sohorabil. Re-check before quoting a customer.",
+  "modal": {
+    "gpu_per_hour": {
+      "T4": 0.59,
+      "L4": 0.80,
+      "A10G": 1.10,
+      "L40S": 1.95,
+      "A100-40GB": 2.10,
+      "A100-80GB": 2.50,
+      "RTX-PRO-6000": 3.03,
+      "H100": 3.95,
+      "H200": 4.54,
+      "B200": 6.25,
+      "B300": 7.10
+    },
+    "cpu_core_per_hour": 0.0473,
+    "memory_gib_per_hour": 0.008,
+    "volume_gib_per_month": 0.09,
+    "egress_per_gib": 0.04,
+    "notes": "Standard Functions rates. Sandboxes cost 3x for CPU and memory. Non-preemptible and region-pinned containers cost more. Modal also sells hosted LLM tokens (e.g. DeepSeek-V4.1-Flash $0.25 in / $1.00 out per 1M tokens)."
+  }
+}

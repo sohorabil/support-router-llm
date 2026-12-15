@@ -1,0 +1,24 @@
+# Python toolbox and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit keys
+.env
+.env.*
+!.env.example
+
+# Data and model files: too big for git, and data may hold personal info
+data/
+models/
+*.gguf
+*.safetensors
+*.bin
+*.jsonl
+
+# Editor and OS clutter
+.DS_Store
+.vscode/
+
+# Course script (not mine to publish; contains the course board key)
+THREAD.md
