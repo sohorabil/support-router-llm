@@ -118,7 +118,6 @@ Every script prints its expected cost before it spends money. `costs.py` holds t
 | [`capstone-brief.md`](capstone-brief.md) | Client scoping, recommendation, risks, handover |
 | [`PROJECT-SUMMARY.md`](PROJECT-SUMMARY.md) | Full project write-up |
 | [`fde-progress.md`](fde-progress.md) | Every run with predicted vs actual cost |
-| [`my-notes.md`](my-notes.md) | Level-by-level learning notes |
 
 ## Tech stack
 
